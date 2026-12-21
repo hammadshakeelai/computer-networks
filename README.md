@@ -83,7 +83,7 @@ Cross-Cutting:          Network Security | Cloud VPCs & Overlays | K8s CNI | Soc
 | **[05. Security & Defense](modules/05-network-security-and-defense/)** | Stateful Firewalls, IPsec/WireGuard VPNs, DDoS & SYN Floods, MitM attacks, Zero Trust | `nftables`, `iptables`, WireGuard |
 | **[06. Cloud & DevOps](modules/06-modern-cloud-and-devops-networking/)** | Cloud VPCs, Subnets & Gateways, SDN & OpenFlow, VXLAN overlays, Kubernetes CNI | Docker networks, CNI specs |
 | **[07. Labs & Tooling](modules/07-hands-on-labs-and-tools/)** | Cisco Packet Tracer configurations, Wireshark lab analysis, Linux CLI cheat sheet | Packet Tracer, Wireshark, CLI |
-| **[08. Socket Programming](code/)** | Raw TCP & UDP Client/Server implementations, Multi-client Chat, Web Server | Python 3, ANSI C |
+| **[08. Socket Programming](code/)** | TCP echo client and server, HTTP server | Python 3 |
 
 ---
 
@@ -100,13 +100,7 @@ Whether you have 4 weeks for an intensive boot-camp or 12 weeks for a university
 | :--- | :--- | :--- |
 | [`tcp_echo_server.py`](code/python/tcp_echo_server.py) | Python | Low-level TCP socket server accepting client connections |
 | [`tcp_echo_client.py`](code/python/tcp_echo_client.py) | Python | TCP socket client with timing and byte-stream verification |
-| [`udp_server.py`](code/python/udp_server.py) | Python | Connectionless UDP datagram server |
-| [`udp_client.py`](code/python/udp_client.py) | Python | Datagram transmission and timeout handling |
-| [`multi_client_chat_server.py`](code/python/multi_client_chat_server.py) | Python | Non-blocking socket I/O with `selectors` |
 | [`simple_http_server.py`](code/python/simple_http_server.py) | Python | Raw HTTP/1.1 socket parser without frameworks |
-| [`port_scanner.py`](code/python/port_scanner.py) | Python | Multi-threaded TCP SYN/Connect port discovery tool |
-| [`simple_tcp_server.c`](code/c/simple_tcp_server.c) | C | POSIX BSD socket server demonstrating memory buffers |
-| [`simple_tcp_client.c`](code/c/simple_tcp_client.c) | C | POSIX BSD socket client communicating via syscalls |
 
 ---
 
